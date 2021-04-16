@@ -1,8 +1,8 @@
-### Build History <br>
+# Build History
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/build_status_badge.svg)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/build_status_badge.svg)
-<br>
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)
-### Build stats
+*** 
+# Build stats
 ## Templates that took longest to instantiate 
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates.png)
 | Label | Name | Times | Avg (ms) |
