@@ -1,32 +1,19 @@
-### build history </br>
+### Build History </br>
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/build_status_badge.svg)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/build_status_badge.svg)
 </br>
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)
-### Another section
-## Subsection
- Some interesting data </br>
-## Second Subsection
+### Build stats
+## Templates that took longest to instantiate 
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates.png)
-
-
 | Label | Name | Times | Avg (ms) |
-|-------|:------:|-------|----------|
-| **0** | `checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>` | **358** | **252** |
-
-<details> <summary> See more </summary>
-<table style="width:100%">
-  <tr>
-    <th>Label </th>
-    <th>Name </th>
-    <th>Times </th>
-    <th>Avg (ms)</th>
-  </tr>
-  <tr>
-    <td><b>0</b></td>
-    <td> <pre> checkpoint::instantiateObjSerializer&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer&lt;checkpoint::buffer::ManagedBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt; </pre> </td>
-    <td>358</td>
-    <td>358</td>
-  </tr>
-</table>
-</details>
-
+|---|:---:|---|---|
+| **0** | ` checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>`` | **358** | **252** |
+| **1** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register`` | **358** | **252** |
+| **2** | ` fmt::v7::detail::vformat_to<char>`` | **393** | **221** |
+| **3** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register`` | **358** | **180** |
+| **4** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register`` | **358** | **142** |
+| **5** | ` fmt::v7::detail::format_handler<fmt::v7::detail::buffer_appender<char>, char, fmt::v7::basic_format_context<fmt::v7::detail::buffer_appender<char>, char> >::on_format_specs`` | **393** | **127** |
+| **6** | ` vt::location::EntityLocationCoord<int>::EntityLocationCoord`` | **488** | **100** |
+| **7** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register`` | **358** | **115** |
+| **8** | ` std::make_unique<vt::location::EntityLocationCoord<int>>`` | **244** | **166** |
+***<details> <summary> See more </summary><table style="width:100%"><tr><th>Label </th><th>Name </th><th>Times </th><th>Avg (ms)</th></tr><tr><td><b>0</b></td><td><pre> checkpoint::instantiateObjSerializer&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer&lt;checkpoint::buffer::ManagedBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt;</pre></td><td><b>358</b></td><td>252</td></tr><tr><td><b>1</b></td><td><pre> checkpoint::dispatch::vrt::InstantiateTupleHelper&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer&lt;checkpoint::buffer::ManagedBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt;::_recur_register</pre></td><td><b>358</b></td><td>252</td></tr><tr><td><b>2</b></td><td><pre> fmt::v7::detail::vformat_to&lt;char&gt;</pre></td><td><b>393</b></td><td>221</td></tr><tr><td><b>3</b></td><td><pre> checkpoint::dispatch::vrt::InstantiateTupleHelper&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer&lt;checkpoint::buffer::ManagedBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt;::_recur_register</pre></td><td><b>358</b></td><td>180</td></tr><tr><td><b>4</b></td><td><pre> checkpoint::dispatch::vrt::InstantiateTupleHelper&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt;::_recur_register</pre></td><td><b>358</b></td><td>142</td></tr><tr><td><b>5</b></td><td><pre> fmt::v7::detail::format_handler&lt;fmt::v7::detail::buffer_appender&lt;char&gt;, char, fmt::v7::basic_format_context&lt;fmt::v7::detail::buffer_appender&lt;char&gt;, char&gt; &gt;::on_format_specs</pre></td><td><b>393</b></td><td>127</td></tr><tr><td><b>6</b></td><td><pre> vt::location::EntityLocationCoord&lt;int&gt;::EntityLocationCoord</pre></td><td><b>488</b></td><td>100</td></tr><tr><td><b>7</b></td><td><pre> checkpoint::dispatch::vrt::InstantiateTupleHelper&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt;::_recur_register</pre></td><td><b>358</b></td><td>115</td></tr><tr><td><b>8</b></td><td><pre> std::make_unique&lt;vt::location::EntityLocationCoord&lt;int&gt;&gt;</pre></td><td><b>244</b></td><td>166</td></tr></table></details>
