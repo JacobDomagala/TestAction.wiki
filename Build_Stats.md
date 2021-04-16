@@ -13,4 +13,20 @@
 |-------|:------:|-------|----------|
 | **0** | `checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>` | **358** | **252** |
 
-* `checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>`
+<details> <summary> See more </summary>
+<table style="width:100%">
+  <tr>
+    <th>Label </th>
+    <th>Name </th>
+    <th>Times </th>
+    <th>Avg (ms)</th>
+  </tr>
+  <tr>
+    <td><b>0</b></td>
+    <td> <pre> checkpoint::instantiateObjSerializer&lt;vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer&lt;checkpoint::buffer::ManagedBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::PackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::UserBuffer&gt;, checkpoint::UnpackerBuffer&lt;checkpoint::buffer::IOBuffer&gt;, checkpoint::Sizer&gt; </pre> </td>
+    <td>358</td>
+    <td>358</td>
+  </tr>
+</table>
+</details>
+
