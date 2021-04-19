@@ -1,1 +1,1 @@
-https://github.com/JacobDomagala/TestAction/pull/1
+[CLICK ME](https://github.com/JacobDomagala/TestAction/wiki/Build-Stats)
