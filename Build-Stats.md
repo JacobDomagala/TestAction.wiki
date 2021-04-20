@@ -15,7 +15,7 @@ Configuration:
 - Production Mode: **OFF**
 <br><br>[![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)
 ## Past Builds
-<details> <summary> <b> CLICK HERE TO SEE PAST BUILDS </b> </summary><table style="width:100%"><tr><th>Run</th><th>Date</th><th>Total time</th><th>vt-lib time</th><th>Tests and Examples</th><th>Commit SHA</th></tr><tr><td><b>8</b></td><td>20 April 2021</td><td>52min 20sec</td><td>11min 44sec</td><td>40min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/d536dae48416cb50be602fdbb4d6658e3858dda7'>Commit</a></td></tr><tr><td><b>7</b></td><td>20 April 2021</td><td>49min 20sec</td><td>10min 44sec</td><td>38min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/95083fbeda1c9253c5cc2ea61c51888d26c454ba'>Commit</a></td></tr><tr><td><b>6</b></td><td>19 April 2021</td><td>45min 20sec</td><td>8min 44sec</td><td>36min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/904861b6986a3286c6f9a1dd0e455d784f83fcbc'>Commit</a></td></tr><tr><td><b>5</b></td><td>19 April 2021</td><td>49min 23sec</td><td>9min 27sec</td><td>39min 56sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/3006579a7fc27275c65eca4fae033b4b9743c4a7'>Commit</a></td></tr><tr><td><b>4</b></td><td>17 April 2021</td><td>45min 33sec</td><td>8min 46sec</td><td>36min 47sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/69009bde4fab75dfc200965267f31c95524a11ca'>Commit</a></td></tr><tr><td><b>3</b></td><td>17 April 2021</td><td>53min 32sec</td><td>10min 20sec</td><td>43min 12sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/a9ab0f8d6923d2e7a90653913b3f42680c7b73e7'>Commit</a></td></tr></table></details>
+<details> <summary> <b> CLICK HERE TO SEE PAST BUILDS </b> </summary><table style="width:100%"><tr><th>Run</th><th>Date</th><th>Total time</th><th>vt-lib time</th><th>Tests and Examples</th><th>Commit SHA</th></tr><tr><td><b>9</b></td><td>20 April 2021</td><td>42min 20sec</td><td>6min 44sec</td><td>35min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/9376b625348ba83ab02eb0f35535e1c458beea8b'>Commit</a></td></tr><tr><td><b>8</b></td><td>20 April 2021</td><td>52min 20sec</td><td>11min 44sec</td><td>40min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/d536dae48416cb50be602fdbb4d6658e3858dda7'>Commit</a></td></tr><tr><td><b>7</b></td><td>20 April 2021</td><td>49min 20sec</td><td>10min 44sec</td><td>38min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/95083fbeda1c9253c5cc2ea61c51888d26c454ba'>Commit</a></td></tr><tr><td><b>6</b></td><td>19 April 2021</td><td>45min 20sec</td><td>8min 44sec</td><td>36min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/904861b6986a3286c6f9a1dd0e455d784f83fcbc'>Commit</a></td></tr><tr><td><b>5</b></td><td>19 April 2021</td><td>49min 23sec</td><td>9min 27sec</td><td>39min 56sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/3006579a7fc27275c65eca4fae033b4b9743c4a7'>Commit</a></td></tr><tr><td><b>4</b></td><td>17 April 2021</td><td>45min 33sec</td><td>8min 46sec</td><td>36min 47sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/69009bde4fab75dfc200965267f31c95524a11ca'>Commit</a></td></tr><tr><td><b>3</b></td><td>17 April 2021</td><td>53min 32sec</td><td>10min 20sec</td><td>43min 12sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/a9ab0f8d6923d2e7a90653913b3f42680c7b73e7'>Commit</a></td></tr></table></details>
  
 *** 
 # Build Stats
@@ -53,19 +53,19 @@ Following graphs were generated using data created by [ClangBuildAnalyzer](https
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates_sets.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates_sets.png)
 | Label | Name | Times | Avg (ms) |
 |---|:---:|---|---|
-| **7** | ` checkpoint::instantiateObjSerializer<$>` | **618** | **202** |
-| **8** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register` | **618** | **202** |
-| **9** | ` checkpoint::dispatch::Traverse::with<$>` | **5009** | **24** |
-| **10** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$>` | **4326** | **28** |
-| **15** | ` std::make_unique<$>` | **3854** | **30** |
-| **16** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$>` | **4997** | **23** |
-| **17** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$>` | **3289** | **33** |
-| **18** | ` checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive` | **3217** | **33** |
-| **19** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt` | **4326** | **23** |
-| **20** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$>` | **4326** | **23** |
-| **21** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar` | **4326** | **23** |
-| **22** | ` fmt::v7::detail::vformat_to<$>` | **395** | **244** |
-| **23** | ` testing::internal::TypeParameterizedTestSuite<$>::Register` | **21** | **3810** |
+| **0** | ` checkpoint::instantiateObjSerializer<$>` | **618** | **202** |
+| **1** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register` | **618** | **202** |
+| **2** | ` checkpoint::dispatch::Traverse::with<$>` | **5009** | **24** |
+| **3** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$>` | **4326** | **28** |
+| **4** | ` std::make_unique<$>` | **3854** | **30** |
+| **5** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$>` | **4997** | **23** |
+| **6** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$>` | **3289** | **33** |
+| **7** | ` checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive` | **3217** | **33** |
+| **8** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt` | **4326** | **23** |
+| **9** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$>` | **4326** | **23** |
+| **10** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar` | **4326** | **23** |
+| **11** | ` fmt::v7::detail::vformat_to<$>` | **395** | **244** |
+| **12** | ` testing::internal::TypeParameterizedTestSuite<$>::Register` | **21** | **3810** |
 *** 
 ## Most expensive headers 
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_headers.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_headers.png)
