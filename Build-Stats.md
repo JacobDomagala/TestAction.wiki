@@ -15,7 +15,7 @@ Configuration:
 - Production Mode: **OFF**
 <br><br>[![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/graph.png)
 ## Past Builds
-<details> <summary> <b> CLICK HERE TO SEE PAST BUILDS </b> </summary><table style="width:100%"><tr><th>Run</th><th>Date</th><th>Total time</th><th>vt-lib time</th><th>Tests and Examples</th><th>Commit SHA</th></tr><tr><td><b>7</b></td><td>20 April 2021</td><td>49min 20sec</td><td>10min 44sec</td><td>38min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/95083fbeda1c9253c5cc2ea61c51888d26c454ba'>Commit</a></td></tr><tr><td><b>6</b></td><td>19 April 2021</td><td>45min 20sec</td><td>8min 44sec</td><td>36min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/904861b6986a3286c6f9a1dd0e455d784f83fcbc'>Commit</a></td></tr><tr><td><b>5</b></td><td>19 April 2021</td><td>49min 23sec</td><td>9min 27sec</td><td>39min 56sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/3006579a7fc27275c65eca4fae033b4b9743c4a7'>Commit</a></td></tr><tr><td><b>4</b></td><td>17 April 2021</td><td>45min 33sec</td><td>8min 46sec</td><td>36min 47sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/69009bde4fab75dfc200965267f31c95524a11ca'>Commit</a></td></tr><tr><td><b>3</b></td><td>17 April 2021</td><td>53min 32sec</td><td>10min 20sec</td><td>43min 12sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/a9ab0f8d6923d2e7a90653913b3f42680c7b73e7'>Commit</a></td></tr></table></details>
+<details> <summary> <b> CLICK HERE TO SEE PAST BUILDS </b> </summary><table style="width:100%"><tr><th>Run</th><th>Date</th><th>Total time</th><th>vt-lib time</th><th>Tests and Examples</th><th>Commit SHA</th></tr><tr><td><b>8</b></td><td>20 April 2021</td><td>52min 20sec</td><td>11min 44sec</td><td>40min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/d536dae48416cb50be602fdbb4d6658e3858dda7'>Commit</a></td></tr><tr><td><b>7</b></td><td>20 April 2021</td><td>49min 20sec</td><td>10min 44sec</td><td>38min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/95083fbeda1c9253c5cc2ea61c51888d26c454ba'>Commit</a></td></tr><tr><td><b>6</b></td><td>19 April 2021</td><td>45min 20sec</td><td>8min 44sec</td><td>36min 36sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/904861b6986a3286c6f9a1dd0e455d784f83fcbc'>Commit</a></td></tr><tr><td><b>5</b></td><td>19 April 2021</td><td>49min 23sec</td><td>9min 27sec</td><td>39min 56sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/3006579a7fc27275c65eca4fae033b4b9743c4a7'>Commit</a></td></tr><tr><td><b>4</b></td><td>17 April 2021</td><td>45min 33sec</td><td>8min 46sec</td><td>36min 47sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/69009bde4fab75dfc200965267f31c95524a11ca'>Commit</a></td></tr><tr><td><b>3</b></td><td>17 April 2021</td><td>53min 32sec</td><td>10min 20sec</td><td>43min 12sec</td><td><a href='https://github.com/JacobDomagala/TestAction/commit/a9ab0f8d6923d2e7a90653913b3f42680c7b73e7'>Commit</a></td></tr></table></details>
  
 *** 
 # Build Stats
@@ -53,21 +53,10 @@ Following graphs were generated using data created by [ClangBuildAnalyzer](https
 [![](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates_sets.png)](https://github.com/JacobDomagala/TestAction/wiki/build_stats/most_expensive_templates_sets.png)
 | Label | Name | Times | Avg (ms) |
 |---|:---:|---|---|
-| **0** | ` std::unordered_map<$>` | **22792** | **13** |
-| **1** | ` std::_Hashtable<$>` | **23888** | **11** |
-| **2** | ` std::unique_ptr<$>` | **16227** | **11** |
-| **3** | ` std::__uniq_ptr_impl<$>` | **16227** | **10** |
-| **4** | ` std::__detail::_Hashtable_alloc<$>` | **23888** | **6** |
-| **5** | ` std::tuple<$>` | **29297** | **4** |
-| **6** | ` std::pair<$>` | **29666** | **4** |
 | **7** | ` checkpoint::instantiateObjSerializer<$>` | **618** | **202** |
 | **8** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register` | **618** | **202** |
 | **9** | ` checkpoint::dispatch::Traverse::with<$>` | **5009** | **24** |
 | **10** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$>` | **4326** | **28** |
-| **11** | ` std::__detail::_Hash_node<$>` | **22801** | **5** |
-| **12** | ` std::__detail::_Hash_node_value_base<$>` | **22800** | **5** |
-| **13** | ` std::__and_<$>` | **76010** | **1** |
-| **14** | ` __gnu_cxx::__aligned_buffer<$>` | **22804** | **5** |
 | **15** | ` std::make_unique<$>` | **3854** | **30** |
 | **16** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$>` | **4997** | **23** |
 | **17** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$>` | **3289** | **33** |
